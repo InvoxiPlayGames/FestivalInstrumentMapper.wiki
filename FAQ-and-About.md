@@ -24,7 +24,7 @@ Currently:
   * This includes Wii Guitar Hero guitars, emulated via [WiitarThing](https://github.com/TheNathannator/WiitarThing).
 * Raphnet Wiitar adapters.
 * PlayStation PDP Riffmaster guitars *set to PS4 mode.*
-* PlayStation 4 Mad Catz Stratocaster and PDP Jaguar guitars. (Untested)
+* PlayStation 4 Mad Catz Stratocaster and PDP Jaguar guitars.
 * PS3 Rock Band and Guitar Hero guitars. (Untested)
 
 \* For Xbox 360 instruments, you **must** Set up Xbox 360 Controller Hiding with the link before mapping your guitar.
@@ -42,8 +42,15 @@ Doing this is highly recommended, as XInput mode can be buggier than HID.
 
 * Whammy and tilt, for overdrive activations, can be tempremental.
 * Sometimes the app won't fully close and will be stuck in the background.
+* Xbox 360 controllers can cause framerate issues.
+* Versions of Windows with random services removed ("debloated") won't work. This can not be fixed.
 
-# Common Error Codes
+# Common Errors and Issues
+
+## "Swap Device" and constant switching between controller and guitar icons
+
+If you are using an Xbox 360 guitar, click the "Set up Xbox 360 Controller Hiding" option in the mapper
+and follow the instructions.
 
 ## "Failed to create synthetic controller. (HRESULT: 80070005)"
 
@@ -53,6 +60,16 @@ Settings.
 **Windows 11:** Settings -> System -> For developers -> Developer Mode
 
 **Windows 10:** Settings -> Update & Security -> For developers -> Developer Mode
+
+## "Failed to create synthetic controller. (HRESULT: 80070422)"
+
+This error, and other related ones, are caused by the "Xbox Accessory Management Service"
+or other Xbox Gaming Services components on your computer not working properly. Double check
+that the Xbox Accessory Management Service isn't disabled in your Windows Services list.
+
+Do note that, due to often removing critical components like this, I will not provide
+any support to users using 'debloated' or otherwise modified Windows installs on the issue
+tracker.
 
 ## "Failed to initialise GipSyntheticEx. (00000001)"
 
@@ -65,4 +82,4 @@ and include your Windows build version (displayed at the bottom of the window).
 # I'm having an issue that isn't on this page.
 
 Go to the [issue tracker](https://github.com/InvoxiPlayGames/FestivalInstrumentMapper/issues)
-and report it there.
+and report it there - if somebody else has reported it, please provide info on their issue report!
