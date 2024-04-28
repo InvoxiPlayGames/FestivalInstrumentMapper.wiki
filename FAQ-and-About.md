@@ -27,8 +27,8 @@ Currently:
 * PlayStation 4 Mad Catz Stratocaster and PDP Jaguar guitars. (Untested)
 * PS3 Rock Band and Guitar Hero guitars. (Untested)
 
-\* Xbox 360 instruments need extra set up steps to avoid duplicate inputs
-in Fortnite.
+\* For Xbox 360 instruments, you **must** Set up Xbox 360 Controller Hiding with the link before mapping your guitar.
+Not doing this will cause both controllers to be detected, meaning you spin around over and over.
 
 # How do I get my Santroller / RCM / Arduino guitar or adapter working?
 
