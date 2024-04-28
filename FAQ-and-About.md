@@ -62,6 +62,10 @@ Download: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-d
 
 Fortnite Festival only supports deploying overdrive with tilt right now - which can be finicky depending on your guitar. Remapping Select/Back to overdrive might come at a later date.
 
+## Mapping succeeds, but guitar inputs don't work in Fortnite
+
+Make sure "Ignore Controller Input" is turned **OFF** in the Mouse and Keyboard settings on Fortnite.
+
 ## "Failed to create synthetic controller. (HRESULT: 80070005)"
 
 Emulating controllers requires Developer Mode to be enabled in Windows
