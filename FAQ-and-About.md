@@ -52,6 +52,12 @@ Doing this is highly recommended, as XInput mode can be buggier than HID.
 If you are using an Xbox 360 guitar, click the "Set up Xbox 360 Controller Hiding" option in the mapper
 and follow the instructions.
 
+## Application (.exe) not opening
+
+If opening the .exe does nothing, try installing the .NET 8 Desktop Runtime from the Microsoft website.
+
+Download: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.4-windows-x64-installer
+
 ## "Failed to create synthetic controller. (HRESULT: 80070005)"
 
 Emulating controllers requires Developer Mode to be enabled in Windows
