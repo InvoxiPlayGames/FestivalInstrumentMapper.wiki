@@ -58,6 +58,10 @@ If opening the .exe does nothing, try installing the .NET 8 Desktop Runtime from
 
 Download: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.4-windows-x64-installer
 
+## Overdrive doesn't work with my guitar
+
+Fortnite Festival only supports deploying overdrive with tilt right now - which can be finicky depending on your guitar. Remapping Select/Back to overdrive might come at a later date.
+
 ## "Failed to create synthetic controller. (HRESULT: 80070005)"
 
 Emulating controllers requires Developer Mode to be enabled in Windows
