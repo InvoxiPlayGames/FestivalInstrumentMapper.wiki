@@ -64,7 +64,11 @@ Fortnite Festival only supports deploying overdrive with tilt right now - which 
 
 ## Mapping succeeds, but guitar inputs don't work in Fortnite
 
-Make sure "Ignore Controller Input" is turned **OFF** in the Mouse and Keyboard settings on Fortnite.
+Make sure "Ignore Controller Input" is turned **OFF** in the Mouse and Keyboard settings on Fortnite. Also make sure you don't have any Xbox services uninstalled.
+
+## Xbox 360 controller inputs are mapped weirdly/wrong
+
+Either close Steam or disable all the external gamepad settings in Steam's controller settings.
 
 ## "Failed to create synthetic controller. (HRESULT: 80070005)"
 
