@@ -58,13 +58,11 @@ If opening the .exe does nothing, try installing the .NET 8 Desktop Runtime from
 
 Download from Microsoft: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.4-windows-x64-installer
 
-## Overdrive doesn't work with my guitar
-
-Fortnite Festival only supports deploying overdrive with tilt right now - which can be finicky depending on your guitar. Remapping Select/Back to overdrive might come at a later date.
-
 ## Mapping succeeds, but guitar inputs don't work in Fortnite
 
 Make sure "Ignore Controller Input" is turned **OFF** in the Mouse and Keyboard settings on Fortnite. Also make sure you don't have any Xbox services uninstalled.
+
+If neither of these are the issue, try rebooting Windows.
 
 ## Xbox 360 controller inputs are mapped weirdly/wrong
 
