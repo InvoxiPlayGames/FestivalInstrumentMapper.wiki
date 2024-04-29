@@ -56,7 +56,7 @@ and follow the instructions.
 
 If opening the .exe does nothing, try installing the .NET 8 Desktop Runtime from the Microsoft website.
 
-Download: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.4-windows-x64-installer
+Download from Microsoft: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.4-windows-x64-installer
 
 ## Overdrive doesn't work with my guitar
 
@@ -74,6 +74,10 @@ Settings.
 **Windows 11:** Settings -> System -> For developers -> Developer Mode
 
 **Windows 10:** Settings -> Update & Security -> For developers -> Developer Mode
+
+## "Failed to initialise GipSyntheticEx. ... (0x8007007E)"
+
+You might need to install the Visual C++ Redistributable, from Microsoft: https://aka.ms/vs/17/release/vc_redist.x64.exe
 
 ## "Failed to create synthetic controller. (HRESULT: 80070422)"
 
