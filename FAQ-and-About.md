@@ -50,7 +50,8 @@ Doing this is highly recommended, as XInput mode can be buggier than HID.
 ## "Swap Device" and constant switching between controller and guitar icons
 
 If you are using an Xbox 360 guitar, click the "Set up Xbox 360 Controller Hiding" option in the mapper
-and follow the instructions.
+and follow the instructions. If you're still having issues,
+[check this issue for more information and experimental fixes](https://github.com/InvoxiPlayGames/FestivalInstrumentMapper/issues/65)
 
 ## Application (.exe) not opening
 
